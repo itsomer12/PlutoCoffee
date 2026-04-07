@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pluto Coffee — Premium Artisan Coffee | DHA Phase 3, Lahore</title>
+  <link rel="icon" type="image/jpeg" href="550663079_17843988714575819_4522067641811221979_n.jpg" />
+  <link rel="shortcut icon" type="image/jpeg" href="550663079_17843988714575819_4522067641811221979_n.jpg" />
+  <meta name="description" content="Pluto Coffee — Experience premium artisan coffee crafted with passion in the heart of DHA Phase 3, Lahore. Order now via WhatsApp for delivery." />
+  <meta name="keywords" content="Pluto Coffee, premium coffee Lahore, DHA Phase 3 coffee, artisan coffee, specialty coffee Lahore" />
+  <meta name="author" content="Pluto Coffee" />
+  <meta property="og:title" content="Pluto Coffee — Premium Artisan Coffee" />
+  <meta property="og:description" content="Experience premium artisan coffee crafted with passion in the heart of DHA Phase 3, Lahore." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- GSAP & Plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+
+  <!-- Lenis Smooth Scroll -->
+  <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js" defer></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== CUSTOM CURSOR ===================== -->
+  <div id="cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="cursor-ring" class="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ===================== PRELOADER ===================== -->
+  <div id="preloader" class="preloader" aria-label="Loading">
+    <div class="preloader__inner">
+      <div class="preloader__coffee-bean">
+        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" class="preloader__bean-svg" aria-hidden="true">
+          <ellipse cx="32" cy="32" rx="18" ry="28" fill="#D5CEA3" opacity="0.9"/>
+          <path d="M32 4C28 18 28 46 32 60" stroke="#1A120B" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <p class="preloader__text">Brewing<span class="preloader__dots">...</span></p>
+    </div>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav id="navbar" class="navbar" aria-label="Main navigation">
+    <div class="navbar__container">
+      <a href="#hero" class="navbar__logo" aria-label="Pluto Coffee - Home">
+        <img src="550663079_17843988714575819_4522067641811221979_n.jpg" alt="Pluto Coffee Logo" class="navbar__logo-img" />
+      </a>
+      <ul class="navbar__links" id="nav-links">
+        <li><a href="#hero" class="navbar__link" data-nav-link>Home</a></li>
+        <li><a href="#about" class="navbar__link" data-nav-link>About</a></li>
+        <li><a href="#menu" class="navbar__link" data-nav-link>Menu</a></li>
+        <li><a href="#order" class="navbar__link navbar__link--cta" data-nav-link>Order Now</a></li>
+      </ul>
+      <button class="navbar__hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+        <span class="navbar__hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== MOBILE MENU OVERLAY ===================== -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu__backdrop"></div>
+    <div class="mobile-menu__content">
+      <ul class="mobile-menu__links">
+        <li><a href="#hero" class="mobile-menu__link" data-mobile-link>Home</a></li>
+        <li><a href="#about" class="mobile-menu__link" data-mobile-link>About</a></li>
+        <li><a href="#menu" class="mobile-menu__link" data-mobile-link>Menu</a></li>
+        <li><a href="#order" class="mobile-menu__link mobile-menu__link--cta" data-mobile-link>Order Now</a></li>
+      </ul>
+      <div class="mobile-menu__footer">
+        <p>Open till 12 AM</p>
+        <p>+92 321 8006981</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section id="hero" class="hero" aria-label="Hero">
+    <div class="hero__bg-wrapper">
+      <div class="hero__bg" data-parallax-bg></div>
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <div class="hero__logo-wrapper" data-reveal>
+        <img src="550663079_17843988714575819_4522067641811221979_n.jpg" alt="Pluto Coffee" class="hero__logo" />
+      </div>
+      <h1 class="hero__title" data-reveal>
+        <span class="hero__title-line">Crafting</span>
+        <span class="hero__title-line hero__title-line--accent">Perfection</span>
+        <span class="hero__title-line">In Every Cup</span>
+      </h1>
+      <p class="hero__subtitle" data-reveal>Premium artisan coffee, roasted to excellence.</p>
+      <a href="#menu" class="hero__cta magnetic-btn" id="hero-cta" aria-label="Explore Menu">
+        <span class="hero__cta-text">Explore Menu</span>
+        <span class="hero__cta-icon" aria-hidden="true">→</span>
+      </a>
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span class="hero__scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT SECTION ===================== -->
+  <section id="about" class="about" aria-label="About Pluto Coffee">
+    <div class="about__container">
+      <div class="about__image-col" data-reveal>
+        <div class="about__image-wrapper">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800&q=80" alt="Artisan coffee preparation at Pluto Coffee" class="about__image" loading="lazy" />
+          <div class="about__image-accent" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="about__text-col">
+        <span class="section-label" data-reveal>Our Story</span>
+        <h2 class="about__heading" data-reveal>
+          Where Passion<br />Meets the <em>Perfect Brew</em>
+        </h2>
+        <p class="about__text" data-reveal>
+          Born from a deep love for exceptional coffee, Pluto Coffee is more than a café — it's a sanctuary for those who appreciate the art of the perfect cup. Every bean is carefully sourced, every roast is meticulously crafted, and every cup tells a story of dedication.
+        </p>
+        <p class="about__text" data-reveal>
+          We believe coffee is an experience — a moment to pause, savor, and connect. From our signature espresso blends to our handcrafted specialty drinks, every sip is a testament to our unwavering pursuit of excellence.
+        </p>
+        <div class="about__location" data-reveal>
+          <div class="about__location-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <p class="about__location-text">Located in the heart of <strong>DHA Phase 3, Lahore</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DIVIDER ===================== -->
+  <div class="section-divider" aria-hidden="true">
+    <div class="section-divider__line"></div>
+    <div class="section-divider__icon">☕</div>
+    <div class="section-divider__line"></div>
+  </div>
+
+  <!-- ===================== MENU SECTION ===================== -->
+  <section id="menu" class="menu" aria-label="Menu Highlights">
+    <div class="menu__container">
+      <span class="section-label" data-reveal>Menu Highlights</span>
+      <h2 class="menu__heading" data-reveal>Our Signature<br /><em>Offerings</em></h2>
+      <div class="menu__grid">
+
+        <!-- Menu Item 1 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&q=80" alt="Pluto Signature Espresso" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Signature Espresso</h3>
+            <p class="menu-card__price">Rs. 1,200</p>
+            <button class="menu-card__order-btn" data-item="Signature Espresso" data-price="Rs. 1,200" aria-label="Order Signature Espresso">Order Now</button>
+          </div>
+        </article>
+
+        <!-- Menu Item 2 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=600&q=80" alt="Caramel Macchiato" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Caramel Macchiato</h3>
+            <p class="menu-card__price">Rs. 1,500</p>
+            <button class="menu-card__order-btn" data-item="Caramel Macchiato" data-price="Rs. 1,500" aria-label="Order Caramel Macchiato">Order Now</button>
+          </div>
+        </article>
+
+        <!-- Menu Item 3 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=600&q=80" alt="Iced Mocha Latte" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Iced Mocha Latte</h3>
+            <p class="menu-card__price">Rs. 1,400</p>
+            <button class="menu-card__order-btn" data-item="Iced Mocha Latte" data-price="Rs. 1,400" aria-label="Order Iced Mocha Latte">Order Now</button>
+          </div>
+        </article>
+
+        <!-- Menu Item 4 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=80" alt="Hazelnut Cappuccino" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Hazelnut Cappuccino</h3>
+            <p class="menu-card__price">Rs. 1,600</p>
+            <button class="menu-card__order-btn" data-item="Hazelnut Cappuccino" data-price="Rs. 1,600" aria-label="Order Hazelnut Cappuccino">Order Now</button>
+          </div>
+        </article>
+
+        <!-- Menu Item 5 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=80" alt="Cold Brew Supreme" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Cold Brew Supreme</h3>
+            <p class="menu-card__price">Rs. 1,800</p>
+            <button class="menu-card__order-btn" data-item="Cold Brew Supreme" data-price="Rs. 1,800" aria-label="Order Cold Brew Supreme">Order Now</button>
+          </div>
+        </article>
+
+        <!-- Menu Item 6 -->
+        <article class="menu-card" data-reveal>
+          <div class="menu-card__image-wrapper">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=600&q=80" alt="Vanilla Velvet Latte" class="menu-card__image" loading="lazy" />
+          </div>
+          <div class="menu-card__info">
+            <h3 class="menu-card__name">Vanilla Velvet Latte</h3>
+            <p class="menu-card__price">Rs. 2,000</p>
+            <button class="menu-card__order-btn" data-item="Vanilla Velvet Latte" data-price="Rs. 2,000" aria-label="Order Vanilla Velvet Latte">Order Now</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ORDER MODAL (per-item popup) ===================== -->
+  <div class="order-modal" id="order-modal" aria-hidden="true">
+    <div class="order-modal__backdrop" id="modal-backdrop"></div>
+    <div class="order-modal__content">
+      <button class="order-modal__close" id="modal-close-btn" aria-label="Close order form">&times;</button>
+      <h3 class="order-modal__title">Place Your Order</h3>
+      <p class="order-modal__item-label" id="modal-item-label"></p>
+
+      <form id="order-form" class="order-form" novalidate>
+        <input type="hidden" id="modal-item-name" />
+        <input type="hidden" id="modal-item-price" />
+
+        <div class="order-form__group">
+          <input type="text" id="order-name" class="order-form__input" placeholder=" " required aria-label="Your Name" autocomplete="name" />
+          <label for="order-name" class="order-form__label">Your Name</label>
+          <span class="order-form__error" id="error-name" role="alert"></span>
+        </div>
+
+        <div class="order-form__group">
+          <input type="tel" id="order-contact" class="order-form__input" placeholder=" " required aria-label="Contact Number" autocomplete="tel" />
+          <label for="order-contact" class="order-form__label">Contact Number</label>
+          <span class="order-form__error" id="error-contact" role="alert"></span>
+        </div>
+
+        <div class="order-form__group">
+          <input type="text" id="order-location" class="order-form__input" placeholder=" " required aria-label="Exact Delivery Location" autocomplete="street-address" />
+          <label for="order-location" class="order-form__label">Exact Location</label>
+          <span class="order-form__error" id="error-location" role="alert"></span>
+        </div>
+
+        <div class="order-form__group">
+          <label class="order-form__select-label">Flavour</label>
+          <select id="order-flavour" class="order-form__select" required aria-label="Select Flavour">
+            <option value="" disabled selected>Select Flavour</option>
+            <option value="Classic">Classic</option>
+            <option value="Caramel">Caramel</option>
+            <option value="Hazelnut">Hazelnut</option>
+            <option value="Vanilla">Vanilla</option>
+            <option value="Mocha">Mocha</option>
+            <option value="No Flavour">No Flavour (Original)</option>
+          </select>
+          <span class="order-form__error" id="error-flavour" role="alert"></span>
+        </div>
+
+        <div class="order-form__group">
+          <label class="order-form__select-label">Sugar Preference</label>
+          <div class="order-form__radio-group">
+            <label class="order-form__radio">
+              <input type="radio" name="sugar" value="With Sugar" checked />
+              <span class="order-form__radio-custom"></span>
+              <span>With Sugar</span>
+            </label>
+            <label class="order-form__radio">
+              <input type="radio" name="sugar" value="Without Sugar" />
+              <span class="order-form__radio-custom"></span>
+              <span>Without Sugar</span>
+            </label>
+            <label class="order-form__radio">
+              <input type="radio" name="sugar" value="Less Sugar" />
+              <span class="order-form__radio-custom"></span>
+              <span>Less Sugar</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="order-form__group">
+          <label class="order-form__select-label">Quantity</label>
+          <div class="order-form__qty">
+            <button type="button" class="order-form__qty-btn" id="qty-minus" aria-label="Decrease quantity">−</button>
+            <span class="order-form__qty-value" id="qty-value">1</span>
+            <button type="button" class="order-form__qty-btn" id="qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <div class="order-form__group">
+          <textarea id="order-notes" class="order-form__input order-form__textarea" placeholder=" " aria-label="Additional Notes" rows="3"></textarea>
+          <label for="order-notes" class="order-form__label">Additional Notes (optional)</label>
+        </div>
+
+        <button type="submit" id="order-submit" class="order-form__submit magnetic-btn" aria-label="Place Order">
+          <span class="order-form__submit-text">Place Order</span>
+          <span class="order-form__submit-loading" aria-hidden="true">
+            <span class="order-form__spinner"></span>
+            <span>Preparing your order...</span>
+          </span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================== ORDER SECTION (general CTA) ===================== -->
+  <section id="order" class="order" aria-label="Place your order">
+    <div class="order__bg-wrapper">
+      <div class="order__bg" data-parallax-bg></div>
+    </div>
+    <div class="order__overlay"></div>
+    <div class="order__container">
+      <div class="order__info-col">
+        <span class="section-label section-label--light" data-reveal>Order Now</span>
+        <h2 class="order__heading" data-reveal>
+          Your Perfect Cup,<br /><em>Delivered</em>
+        </h2>
+        <p class="order__text" data-reveal>
+          Choose your favourite drink from our menu above, customize your flavour and sugar preference, and place your order. We'll have your artisan coffee on its way in no time.
+        </p>
+        <div class="order__features" data-reveal>
+          <div class="order__feature">
+            <span class="order__feature-icon" aria-hidden="true">⚡</span>
+            <span>Fast Delivery</span>
+          </div>
+          <div class="order__feature">
+            <span class="order__feature-icon" aria-hidden="true">☕</span>
+            <span>Freshly Made</span>
+          </div>
+          <div class="order__feature">
+            <span class="order__feature-icon" aria-hidden="true">🏠</span>
+            <span>Door to Door</span>
+          </div>
+        </div>
+      </div>
+      <div class="order__cta-col" data-reveal>
+        <div class="order__cta-card">
+          <div class="order__cta-icon">☕</div>
+          <h3 class="order__cta-title">Ready to Order?</h3>
+          <p class="order__cta-text">Browse our menu above and tap <strong>Order Now</strong> on any item to get started.</p>
+          <a href="#menu" class="order__cta-btn magnetic-btn">Browse Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FIND US / MAP SECTION ===================== -->
+  <section id="find-us" class="find-us" aria-label="Find Us">
+    <div class="find-us__container">
+      <span class="section-label" data-reveal>Find Us</span>
+      <h2 class="find-us__heading" data-reveal>Visit Our <em>Branch</em></h2>
+      <p class="find-us__text" data-reveal>Building 84, Y Block, Sector Y, DHA Phase 3, Lahore</p>
+      <div class="find-us__map-wrapper" data-reveal>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3402.5!2d74.3800!3d31.4800!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDI4JzQ4LjAiTiA3NMKwMjInNDguMCJF!5e0!3m2!1sen!2spk!4v1700000000000"
+          width="100%"
+          height="450"
+          style="border:0; border-radius: 16px;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Pluto Coffee Location - DHA Phase 3, Lahore"
+        ></iframe>
+      </div>
+      <a href="https://www.google.com/maps/search/Building+84+Y+Block+Sector+Y+DHA+Phase+3+Lahore" target="_blank" rel="noopener noreferrer" class="find-us__directions-btn magnetic-btn" data-reveal>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Get Directions
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer id="footer" class="footer" aria-label="Footer">
+    <div class="footer__container">
+      <div class="footer__top">
+        <div class="footer__brand" data-reveal>
+          <img src="550663079_17843988714575819_4522067641811221979_n.jpg" alt="Pluto Coffee Logo" class="footer__logo" />
+          <p class="footer__tagline">Premium Artisan Coffee</p>
+        </div>
+        <div class="footer__info" data-reveal>
+          <h4 class="footer__info-title">Visit Us</h4>
+          <address class="footer__address">
+            Building 84, Y Block, Sector Y<br />
+            DHA Phase 3, Lahore
+          </address>
+        </div>
+        <div class="footer__info" data-reveal>
+          <h4 class="footer__info-title">Hours & Contact</h4>
+          <p>Open till <strong>12 AM</strong></p>
+          <a href="tel:+923218006981" class="footer__contact-link" aria-label="Call Pluto Coffee">+92 321 8006981</a>
+        </div>
+        <div class="footer__social" data-reveal>
+          <h4 class="footer__info-title">Follow Us</h4>
+          <div class="footer__social-icons">
+            <a href="#" class="footer__social-link" aria-label="Instagram">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Facebook">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/923218006981" class="footer__social-link" aria-label="WhatsApp" target="_blank" rel="noopener noreferrer">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 Pluto Coffee. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== FLOATING WHATSAPP BUTTON ===================== -->
+  <a href="https://wa.me/923218006981?text=Hello%20Pluto%20Coffee!%20%E2%98%95%20I%20would%20like%20to%20know%20more." class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="28" height="28" fill="#fff">
+      <path d="M16.004 0C7.165 0 .003 7.16.003 15.997c0 2.82.737 5.573 2.14 7.998L.003 32l8.207-2.108a15.94 15.94 0 007.794 1.986h.007c8.837 0 15.996-7.16 15.996-15.997C32 7.16 24.841 0 16.004 0zm0 29.278a13.32 13.32 0 01-6.798-1.862l-.488-.29-5.058 1.3 1.347-4.886-.316-.502A13.27 13.27 0 012.7 15.997c0-7.34 5.972-13.31 13.314-13.31 7.34 0 13.308 5.97 13.308 13.31 0 7.341-5.975 13.31-13.318 13.31v-.029zm7.304-9.97c-.4-.2-2.368-1.168-2.736-1.3-.368-.134-.636-.2-.904.2s-1.04 1.3-1.272 1.568c-.236.268-.468.3-.868.1-.4-.2-1.688-.622-3.216-1.984-1.188-1.06-1.992-2.37-2.224-2.77-.236-.4-.024-.616.176-.814.18-.18.4-.468.6-.7.2-.236.268-.4.4-.668.134-.268.068-.5-.032-.7-.1-.2-.904-2.18-1.24-2.984-.324-.784-.656-.676-.904-.688l-.768-.012c-.268 0-.7.1-1.068.5s-1.4 1.368-1.4 3.336c0 1.968 1.432 3.868 1.632 4.136.2.268 2.824 4.308 6.84 6.04.956.412 1.7.66 2.284.844.96.304 1.832.26 2.524.158.77-.116 2.368-.968 2.704-1.904.336-.936.336-1.736.236-1.904-.1-.168-.368-.268-.768-.468z"/>
+    </svg>
+    <span class="whatsapp-float__tooltip">Chat with us</span>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
